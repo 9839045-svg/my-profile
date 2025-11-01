@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pulse — Гей-клуб</title>
+  <meta name="description" content="Pulse — стильний гей-клуб. Події, діджеї, бронювання столиків та галерея." />
+  <link rel="stylesheet" href="gey.css" />
+  <link rel="icon" href="/favicon.ico" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="brand-text">
+          <strong>Pulse</strong>
+          <div class="muted small">Гей-клуб • Kyiv</div>
+        </div>
+      </div>
+
+      <nav aria-label="Головна навігація">
+        <a href="#about">Про клуб</a>
+        <a href="#events">Події</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="card main-card">
+          <h1>Вечірки, шоу та відкритість — кожної ночі</h1>
+          <p class="lead">Pulse — простір для свободи й веселощів: танці, тематичні вечірки, drag-шоу та івенти від найгарячіших ді-джеїв. Безпечна атмосфера й відкрита спільнота.</p>
+          <a class="cta" href="#events">Дізнатися про події</a>
+
+          <div class="info-list" role="list">
+            <div class="info-item" role="listitem">Вік 18+</div>
+            <div class="info-item" role="listitem">Резервація столиків</div>
+            <div class="info-item" role="listitem">Безпека та підтримка</div>
+          </div>
+
+          <section id="about" class="about">
+            <h3>Про нас</h3>
+            <p class="muted">Pulse відкрито щодня з 20:00. Ми цінуємо інклюзивність, творчість та гарну музику — тут кожен може бути собою.</p>
+          </section>
+        </div>
+
+        <aside class="sidebar">
+          <div class="card box">
+            <h4>Наступні події</h4>
+            <div class="events" id="events">
+              <article class="event">
+                <time datetime="2025-11-07">07 Листопада</time>
+                <div>
+                  <div class="event-title">Neon Nights — Тематична вечірка</div>
+                  <div class="muted small">DJ: Luna • Вхід від 250 грн</div>
+                </div>
+              </article>
+
+              <article class="event">
+                <time datetime="2025-11-14">14 Листопада</time>
+                <div>
+                  <div class="event-title">Drag Showcase</div>
+                  <div class="muted small">Живі виступи • Резервація рекомендована</div>
+                </div>
+              </article>
+            </div>
+
+            <a class="pill" href="#contact">Забронювати місце</a>
+          </div>
+
+          <div class="card box">
+            <h4>Контакти</h4>
+            <div class="muted small">Адреса: вулиця Прикладу, 12, Kyiv</div>
+            <div class="muted small">Тел: +380 63 000 0000</div>
+            <div class="socials">
+              <a class="pill" href="#">Instagram</a>
+              <a class="pill" href="#">Telegram</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="program">
+        <h2>Програма вечора</h2>
+        <div class="grid">
+          <div class="card">
+            <div class="cover" style="background-image:url('images/dj-1.jpg');"></div>
+            <h3>DJ Set — Luna</h3>
+            <p class="muted">Електронна та хаус-музика, початок о 22:00.</p>
+          </div>
+
+          <div class="card">
+            <div class="cover" style="background-image:url('images/show-1.jpg');"></div>
+            <h3>Drag Showcase</h3>
+            <p class="muted">Чарівні виступи та інтерактивні номери.</p>
+          </div>
+
+          <div class="card">
+            <div class="cover" style="background-image:url('images/crowd.jpg');"></div>
+            <h3>Open Dance Floor</h3>
+            <p class="muted">Танці до ранку під найкращі хіти.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <h2>Галерея</h2>
+        <div class="gallery">
+          <img src="images/gallery1.jpg" alt="Вечірка в клубі — фото 1">
+          <img src="images/gallery2.jpg" alt="Вечірка в клубі — фото 2">
+          <img src="images/gallery3.jpg" alt="Вечірка в клубі — фото 3">
+          <img src="images/gallery4.jpg" alt="Вечірка в клубі — фото 4">
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Контакти та бронювання</h2>
+        <div class="card contact-card">
+          <form action="#" method="post" onsubmit="alert('Форма прикладу: в реальному сайті налаштуйте серверну обробку.'); return false;">
+            <label for="name">Ім'я</label>
+            <input id="name" name="name" type="text" placeholder="Ваше ім'я" required>
+
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" placeholder="+380XXXXXXXXX" required>
+
+            <label for="message">Повідомлення / деталі бронювання</label>
+            <textarea id="message" name="message" rows="4" placeholder="Дата, кількість місць, побажання"></textarea>
+
+            <div class="inline">
+              <button type="submit">Надіслати</button>
+              <a class="pill" href="tel:+380630000000">Зателефонувати</a>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="muted small">© Pulse • Усі права захищені</div>
+        <div class="muted small">Політика конфіденційності</div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

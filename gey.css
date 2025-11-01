@@ -1,0 +1,91 @@
+.header{
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    background: linear-gradient(45deg, rgb(65, 10, 73) 0%, rgb(145, 10, 140) 50%, rgb(127, 40, 136) 100%);
+    height: 200px;
+    font-size: 0.5em;
+    padding: 0 40px;
+    box-sizing: border-box;
+    width: 100%;
+}
+.main, .logo, .menubar, .site_content, .footer {
+   margin-left: auto;
+   margin-right: auto;
+
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: auto;
+    padding-bottom: 0;
+}
+.logo h1, .logo h2 {
+   font: normal 300% 'century gothic', arial, sans-serif;
+   margin: 0;
+}
+
+.logo_text h1, .logo_text h1 a, .logo_text h1 a:hover {
+   padding: 22px 0 0 0;
+   color:#e7e5f0;
+   text-decoration: none;
+   letter-spacing: 0.1em;
+   white-space: nowrap;     
+
+
+}
+.logo_text h2 {
+    font-size: 0.9em;
+    padding: 4px 0 0 0 ;
+    color: #0f020e;
+}
+.menubar {
+    
+    margin: 0;
+    background: rgba(164, 24, 180, 0.703); 
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 6px 18px rgba(8,6,20,0.45);
+    border-radius: 12px;
+    padding: 8px 14px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.menu li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 10px;
+    display: inline-block;
+}
+
+.menu li.selected a {
+    font-weight: 700;
+}
+.ol.menubar li {
+    display: inline;
+    margin: 0 15px 0 15px;
+}
+.content{
+    display: flex;
+    background: linear-gradient(45deg,  rgb(219, 203, 221) 0%, rgb(233, 173, 231) 50%, rgb(225, 126, 236) 100%); 
+     
+    justify-content: center;
+    align-items: 40px;
+    height: 400px;
+    font-size: 0.5em;
+
+}  
+.podii{
+    color: #490a3f;
+    font: normal 200% 'century gothic', arial, sans-serif;
+}
